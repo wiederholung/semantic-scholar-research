@@ -1,6 +1,18 @@
 # Semantic Scholar Research
 
-An unofficial, local-first research plugin for Codex and Claude Code. It searches and disambiguates papers, expands related work, traces citations and references, retrieves snippet evidence, and exports Semantic Scholar-provided BibTeX without sending your API key to another service.
+An unofficial, local-first plugin for researching scientific papers with Semantic Scholar in Codex and Claude Code. It sends your API key only to Semantic Scholar.
+
+## Features
+
+- **Find and identify papers.** Search by topic and filter by year, venue, field of study, or open-access status. Look up a paper by DOI or compare candidate records when you only have a title.
+- **Discover related work.** Get recommendations based on papers you select. Follow a paper’s references to the works it cites, or look up later papers that cite it.
+- **Find relevant passages.** Search indexed snippets for text matching your query and see which paper each passage comes from.
+- **Export BibTeX.** Save the entries Semantic Scholar supplies for your selected papers to a `.bib` file. The plugin flags missing entries and duplicate citation keys.
+
+> [!WARNING]
+> **Before publication, review each BibTeX entry yourself.**
+>
+> Semantic Scholar records can have missing fields or inconsistent formatting. Check the author list, title capitalization, venue, year, and DOI against the publisher’s record, and adjust the entry to meet your target venue’s requirements.
 
 ## Install
 
